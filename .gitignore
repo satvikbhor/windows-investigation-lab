@@ -1,0 +1,11 @@
+# Evidence: publish only a safe subset (registry hives contain password hashes)
+/evidence/*
+!/evidence/manifest.csv
+!/evidence/Supplemental/
+!/evidence/EventLogs/
+/evidence/EventLogs/*
+!/evidence/EventLogs/Security.evtx
+
+# Raw tool output contains local paths and machine details
+/analysis/*
+!/analysis/key-events.csv
